@@ -1,0 +1,2 @@
+# Tembea Kenya
+- Tembea, a travel discovery site that helps visitors explore Kenya's destinations and send trip inquiries. Over four phases you will take it from bare HTML to a styled, interactive, live website. This phase lays the foundation: four semantic, accessible pages with real content — no CSS and no JavaScript yet. Structure done right now is what every later phase builds on.
